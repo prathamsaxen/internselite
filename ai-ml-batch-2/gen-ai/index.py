@@ -35,4 +35,5 @@ def ask(prompt: str) -> str:
 if __name__ == "__main__":
     prompt = " ".join(sys.argv[1:]).strip() or "Hello AI"
     print("Prompt:", prompt)
-    print("Response:", ask(prompt))
+    print("Response:", c vbn"̉sxdcfvgt hp[;]
+    \hgfrdxszAZsdfrgt-[=\;lokuhygfrdsaZASXdcfvgbh'/ (prompt))
